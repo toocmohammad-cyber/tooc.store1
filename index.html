@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه طوسی - لوازم خانگی</title>
+    <style>
+        :root {
+            --bg-color: #f4f4f9; /* سفید مایل به خاکستری */
+            --card-bg: #ffffff; /* سفید خالص */
+            --primary-text: #333333; /* خاکستری تیره */
+            --secondary-text: #666666; /* خاکستری متوسط */
+            --border-color: #e0e0e0; /* طوسی خیلی روشن */
+            --accent-color: #5a6772; /* طوسی مایل به آبی */
+        }
+
+        @font-face {
+            font-family: 'Vazirmatn';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-Regular.woff2') format('woff2');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--primary-text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background-color: var(--card-bg);
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: var(--primary-text);
+        }
+
+        .header p {
+            margin: 5px 0 0;
+            color: var(--secondary-text);
+            font-size: 1rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #e9ecef;
+            padding: 60px 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--secondary-text);
+        }
+
+        /* Products Section */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #f0f0f0;
+        }
+
+        .product-card-content {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card h3 {
+            margin: 0 0 10px;
+            font-size: 1.2rem;
+            color: var(--primary-text);
+        }
+
+        .product-card .price {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .product-card .description {
+            color: var(--secondary-text);
+            font-size: 0.9rem;
+            flex-grow: 1;
+            margin-bottom: 20px;
+        }
+
+        .product-card .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            text-align: center;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            margin-top: auto;
+        }
+
+        .product-card .btn:hover {
+            background-color: #455059;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #343a40;
+            color: #f8f9fa;
+            padding: 40px 0;
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+
+        .footer .address {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>فروشگاه طوسی</h1>
+            <p>تخصصی‌ترین مرکز فروش لوازم خانگی در مشهد</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>بهترین لوازم خانگی، برای بهترین خانه‌ها</h2>
+            <p>کیفیت، دوام و زیبایی را با محصولات ما تجربه کنید.</p>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products">
+            <div class="products-grid" id="product-list">
+                <!-- محصولات با جاوااسکریپت در اینجا قرار می گیرند -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h2>فروشگاه طوسی</h2>
+            <p class="address">
+                آدرس: مشهد، خیابان سناباد، بعد از سناباد ۵۹، پلاک ۷۱۹
+            </p>
+            <p>برای مشاوره و خرید حضوری منتظر شما هستیم.</p>
+            <p>&copy; 1403 - تمام حقوق برای فروشگاه طوسی محفوظ است.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const products = [
+                { name: 'کولر گازی', desc: 'خنکی بی‌نظیر در روزهای گرم تابستان.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Cooler+Gazi' },
+                { name: 'یخچال فریزر ساید', desc: 'فضای جادار و طراحی مدرن برای آشپزخانه شما.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Yakhchal+Freezer' },
+                { name: 'ماشین لباسشویی', desc: 'تمیزی و لطافت لباس‌ها با آخرین تکنولوژی شستشو.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Mashin+Lebasshooei' },
+                { name: 'ماشین ظرفشویی', desc: 'آسودگی خیال بعد از مهمانی‌ها، ظروف درخشان.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Mashin+Zarfshooei' },
+                { name: 'جاروبرقی', desc: 'قدرت مکش بالا برای خانه‌ای عاری از گرد و غبار.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Jaroobarghi' },
+                { name: 'هیتر گازی', desc: 'گرمای مطبوع و ایمن برای فصول سرد سال.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Heater+Gazi' },
+                { name: 'کولر آبی', desc: 'راه حلی اقتصادی و کارآمد برای هوای خشک و گرم.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Cooler+Abi' },
+                { name: 'بخاری بدون دودکش', desc: 'گرمایش سریع و مناسب برای فضاهای کوچک و متوسط.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Bokhari' },
+                { name: 'اجاق گاز', desc: 'آشپزی حرفه‌ای با شعله‌های قدرتمند و طراحی زیبا.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Ojag+Gaz' },
+                { name: 'مایکروویو', desc: 'پخت و پز سریع و آسان برای زندگی پرمشغله امروزی.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Microwave' },
+                { name: 'تلویزیون هوشمند', desc: 'تجربه سینمایی در خانه با کیفیت تصویر فوق‌العاده.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Television' },
+                { name: 'آبمیوه‌گیری', desc: 'نوشیدنی‌های سالم و طبیعی در هر لحظه.', img: 'https://placehold.co/600x400/e0e0e0/333?text=Abmivegiri' }
+            ];
+
+            const productListContainer = document.getElementById('product-list');
+            
+            products.forEach(product => {
+                const card = `
+                    <div class="product-card">
+                        <img src="${product.img}" alt="${product.name}">
+                        <div class="product-card-content">
+                            <h3>${product.name}</h3>
+                            <p class="description">${product.desc}</p>
+                            <p class="price">قیمت: تماس بگیرید</p>
+                            <a href="#" class="btn">اطلاعات بیشتر</a>
+                        </div>
+                    </div>
+                `;
+                productListContainer.innerHTML += card;
+            });
+        });
+    </script>
+
+</body>
+</html>
